@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36848122/README.md)
 # Sales Performance Dashboard with Power BI and Gemini
 
 **[Samit Kumar Desmukh](https://github.com/samitdesmukh)** · Retail analytics · January 2023 – November 2026 · India
